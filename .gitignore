@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+postgres_data/
+backend/node_modules/
+frontend/node_modules/
+frontend/dist/
+~$*.docx
